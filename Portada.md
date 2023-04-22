@@ -80,7 +80,7 @@ title: "Flowchart: Plataforma de Contratación del Sector Público"
 %%{init: {"flowchart": {"defaultRenderer": "elk"}} }%%
 
 flowchart TB
-    subgraph "Primer nivel"
+    subgraph "Primer nivel (*)"
         
         Inicio([fa:fa-spinner Inicio]) --> Licitaciones["Licitaciones"]
         Inicio --> Publicaciones["Publicaciones"]
