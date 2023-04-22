@@ -1,6 +1,6 @@
 # [Plataforma de Contratación del Sector Público](https://contrataciondelestado.es/wps/portal/plataforma)
 
-![Logo Plataforma Contratación del Estado](https://contrataciondelestado.es/TemaPlaceNuevo/themes/html/TemaPlaceNuevo/logoPLACE.PNG "Plataforma de Contratación Electrónica")
+![Logo Plataforma Contratación del Estado](./img/TemaPlaceNuevo/logoPLACE.PNG "Plataforma de Contratación Electrónica")
 
 [TOC]
 
@@ -69,6 +69,10 @@ WEB))
     Información
     Buscador
 ```
+
+<sub>El mapa web no dispone de enlaces web, de momento...</sub>
+
+----
 
 | [![Licitaciones][IconoLicitaciones]](https://contrataciondelestado.es/wps/portal/licRecientes "Licitaciones") | [![Buscar publicaciones][IconoPublicaciones]](https://contrataciondelestado.es/wps/portal/licitaciones "Buscar publicaciones") | [![Perfil contratante][PerfilContratante]](https://contrataciondelestado.es/wps/portal/perfilContratante "Perfil contratante") | [![Empresas][IconoEmpresas]](https://contrataciondelestado.es/wps/portal/empresas "Empresas") | [![Organismos públicos][IconoOrganismosPúblicos]](https://contrataciondelestado.es/wps/portal/organismosPublicos "Organismos públicos") |
 |:--------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------:|
