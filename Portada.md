@@ -77,8 +77,6 @@ WEB))
 ---
 title: "Flowchart: Plataforma de Contratación del Sector Público"
 ---
-%%{init: {"flowchart": {"defaultRenderer": "elk"}} }%%
-
 flowchart TB
     subgraph "Primer nivel (*)"
         
