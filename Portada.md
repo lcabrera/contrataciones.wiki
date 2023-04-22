@@ -77,6 +77,41 @@ Inicio | [Publicaciones](https://contrataciondelestado.es/wps/portal/!ut/p/b0/04
 
 ----
 
+```mermaid
+---
+title: "Flowchart: Plataforma de Contratación del Sector Público"
+---
+%%{init: {"flowchart": {"defaultRenderer": "elk"}} }%%
+
+flowchart TB
+    subgraph "Primer nivel"
+        
+        Inicio([fa:fa-spinner Inicio]) --> Licitaciones["Licitaciones"]
+        Inicio --> Publicaciones["Publicaciones"]
+        Inicio --> PerfilContratante["Perfil contratante"]
+        Inicio --> Empresas["Empresas"]
+        Inicio --> OrganismosPúblicos["Organismos públicos"]
+
+        %% click Licitaciones callback "Tooltip for a callback 0"
+        %% click Publicaciones "https://www.github.com" "This is a tooltip for a link 1"
+        %% click PerfilContratante call callback() "Tooltip for a callback 2"
+        %% click Empresas href "https://www.github.com" "Tooltip Empresas"
+    end
+
+    subgraph "Licitaciones"
+        direction TB
+        Licitaciones --> ContratosMenores["Contratos menores"]
+        %% click ContratosMenores href "a" "a" _blank
+        Licitaciones --> EncargosAMediosPropios["Encargos a\nmedios propios"]
+        %% click EncargosAMediosPropios href "a" "a" _blank
+        Licitaciones --> ConsultasDeMercado["Consultas\nde mercado"]
+        %% click ConsultasDeMercado href "a" "a" _blank
+    end
+
+```
+
+----
+
 Actualidad de la Plataforma
 
 Noticias
