@@ -1,15 +1,18 @@
 # [Plataforma de Contratación del Sector Público](https://contrataciondelestado.es/wps/portal/plataforma)
 
-[![Ministerio de Economía y Hacienda. Abre en ventana nueva.](https://contrataciondelestado.es/TemaPlaceNuevo/themes/html/TemaPlaceNuevo/MinisterioLogo.jpg "Dirección General del Patrimonio del Estado")](http://www.minhafp.gob.es/ "Ministerio de Hacienda y Administraciones Públicas. Abre en ventana nueva.")
+![Logo Plataforma Contratación del Estado](https://contrataciondelestado.es/TemaPlaceNuevo/themes/html/TemaPlaceNuevo/logoPLACE.PNG "Plataforma de Contratación Electrónica")
 
-[![Logo Plataforma Contratación del Estado](https://contrataciondelestado.es/TemaPlaceNuevo/themes/html/TemaPlaceNuevo/logoPLACE.PNG "Plataforma de Contratación Electrónica")](https://contrataciondelestado.es/wps/portal/!ut/p/b1/04_Sj9Q1NDEzMzA0MzI004_Qj8pLLMtMTyzJzM9LzAHxo8zinYItLBydDB0NDIxDLQwczQIDnS1dDIwMLI2BCiKBCgxwAEcDQvrD9aPASkyNnU3CvMICzII93Q0MPD3cXHxCDU0N3I3MoArwWOHnkZ-bqp8blWPpqeuoCAA4JZAF/dl4/d5/L2dJQSEvUUt3QS80SmtFL1o2X0JTODhBQjFBMDAzVTgwQTZRUUM5RDAyMDkz/?nID=Z6_BS88AB1A003U80A6QQC9D02093&cID=Z6_BS88AB1A003U80A6QQC9D02093)
+[TOC]
+
+## Mapa Web
 
 ```mermaid
 ---
-title: "Plataforma de Contratación del Sector Público"
+title: "Mapa Web: Plataforma de Contratación del Sector Público"
 ---
 mindmap
-MAPA((WEB))
+MAPA((MAPA
+WEB))
     Inicio["Inicio"]
     %% click Inicio href "a" "a" _blank
     Publicaciones
@@ -66,10 +69,6 @@ MAPA((WEB))
     Información
     Buscador
 ```
-
-Inicio | [Publicaciones](https://contrataciondelestado.es/wps/portal/!ut/p/b0/04_Sj9CPykssy0xPLMnMz0vMAfGjzOJNXP2dnd08jAwsgo1dDIx8XEJDzTyAXHcj_YJsR0UAIk-WfA!!/ "Publicaciones") | [Perfil Contratante](https://contrataciondelestado.es/wps/portal/!ut/p/b1/04_Sj9Q1NDEzMzA0MzI004_Qj8pLLMtMTyzJzM9LzAHxo8zinYItLBydDB0NDIxDLQwczQIDnS1dDIwMLI2BCiKBCgxwAEcDQvrD9aPASkyNnU3CvMICzII93Q0MPD3cXHxCDU0N3I3MoArwWOHnkZ-bqp8blWPpqeuoCAA4JZAF/dl4/d5/L2dJQSEvUUt3QS80SmtFL1o2X0FWRVFBSTkzMEdSUEUwMkJSNzY0Rk8zMDAw/ "Búsqueda Perfil Contratante") | [Empresas](https://contrataciondelestado.es/wps/portal/!ut/p/b1/04_Sj9Q1NDEzMzA0MzI004_Qj8pLLMtMTyzJzM9LzAHxo8zinYItLBydDB0NDIxDLQwczQIDnS1dDIwMLI2BCiKBCgxwAEcDQvrD9aPASkyNnU3CvMICzII93Q0MPD3cXHxCDU0N3I3MoArwWOHnkZ-bqp8blWPpqeuoCAA4JZAF/dl4/d5/L2dJQSEvUUt3QS80SmtFL1o2X0JTODhBQjFBMDg3QkQwQTZFMzY1UTEyMEc2/ "Empresas") | [Organismos Públicos](https://contrataciondelestado.es/wps/portal/!ut/p/b1/04_Sj9Q1NDEzMzA0MzI004_Qj8pLLMtMTyzJzM9LzAHxo8zinYItLBydDB0NDIxDLQwczQIDnS1dDIwMLI2BCiKBCgxwAEcDQvrD9aPASkyNnU3CvMICzII93Q0MPD3cXHxCDU0N3I3MoArwWOHnkZ-bqp8blWPpqeuoCAA4JZAF/dl4/d5/L2dJQSEvUUt3QS80SmtFL1o2X0JTODhBQjFBMDg3QkQwQTZFMzY1UTEyMDA1/ "Organismos Públicos") | [Verificar CSV](https://contrataciondelestado.es/wps/portal/!ut/p/b1/04_Sj9Q1NDEzMzA0MzI004_Qj8pLLMtMTyzJzM9LzAHxo8zinYItLBydDB0NDIxDLQwczQIDnS1dDIwMLI2BCiKBCgxwAEcDQvrD9aPASkyNnU3CvMICzII93Q0MPD3cXHxCDU0N3I3MoArwWOHnkZ-bqp8blWPpqeuoCAA4JZAF/dl4/d5/L2dJQSEvUUt3QS80SmtFL1o2XzUzQzRWSlZQNkNQOUQwQVFSTkFBMDgwMFMx/) | [Información](https://contrataciondelestado.es/wps/portal/!ut/p/b1/04_Sj9Q1NDEzMzA0MzI004_Qj8pLLMtMTyzJzM9LzAHxo8zinYItLBydDB0NDIxDLQwczQIDnS1dDIwMLI2BCiKBCgxwAEcDQvrD9aPASkyNnU3CvMICzII93Q0MPD3cXHxCDU0N3I3MoArwWOHnkZ-bqp8blWPpqeuoCAA4JZAF/dl4/d5/L2dJQSEvUUt3QS80SmtFL1o2X0JTODhBQjFBMEdKSjUwQU0wNExHUDEzMEUy/ "Información") | [Contacto](https://contrataciondelestado.es/wps/portal/!ut/p/b1/04_Sj9Q1NDEzMzA0MzI004_Qj8pLLMtMTyzJzM9LzAHxo8zinYItLBydDB0NDIxDLQwczQIDnS1dDIwMLI2BCiKBCgxwAEcDQvrD9aPASkyNnU3CvMICzII93Q0MPD3cXHxCDU0N3I3MoArwWOHnkZ-bqp8blWPpqeuoCAA4JZAF/dl4/d5/L2dJQSEvUUt3QS80SmtFL1o2X0JTODhBQjFBMDBRVDMwQU1BTUFBTFQyRzk2/ "Contacto") | [Buscador](https://contrataciondelestado.es/wps/portal/!ut/p/b1/04_Sj9Q1NDEzMzA0MzI004_Qj8pLLMtMTyzJzM9LzAHxo8zinYItLBydDB0NDIxDLQwczQIDnS1dDIwMLI2BCiKBCgxwAEcDQvrD9aPASkyNnU3CvMICzII93Q0MPD3cXHxCDU0N3I3MoArwWOHnkZ-bqp8blWPpqeuoCAA4JZAF/dl4/d5/L2dJQSEvUUt3QS80SmtFL1o2X0FWRVFBSTkzMDA5Q0IwMlJBNFJHVTIyMDk3/ "Buscador") | [Datos abiertos](https://contrataciondelestado.es/wps/portal/!ut/p/b1/04_Sj9Q1NDEzMzA0MzI004_Qj8pLLMtMTyzJzM9LzAHxo8zinYItLBydDB0NDIxDLQwczQIDnS1dDIwMLI2BCiKBCgxwAEcDQvrD9aPASkyNnU3CvMICzII93Q0MPD3cXHxCDU0N3I3MoArwWOHnkZ-bqp8blWPpqeuoCAA4JZAF/dl4/d5/L2dJQSEvUUt3QS80SmtFL1o2X0sxQzhBQjFBMEdBUjUwUUpJR1FDMTRKSDY3/ "Datos abiertos")
-
-----
 
 | [![Licitaciones][IconoLicitaciones]](https://contrataciondelestado.es/wps/portal/licRecientes "Licitaciones") | [![Buscar publicaciones][IconoPublicaciones]](https://contrataciondelestado.es/wps/portal/licitaciones "Buscar publicaciones") | [![Perfil contratante][PerfilContratante]](https://contrataciondelestado.es/wps/portal/perfilContratante "Perfil contratante") | [![Empresas][IconoEmpresas]](https://contrataciondelestado.es/wps/portal/empresas "Empresas") | [![Organismos públicos][IconoOrganismosPúblicos]](https://contrataciondelestado.es/wps/portal/organismosPublicos "Organismos públicos") |
 |:--------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------:|
