@@ -1,6 +1,6 @@
 # [Plataforma de Contratación del Sector Público](https://contrataciondelestado.es/wps/portal/plataforma)
 
-![Logo Plataforma Contratación del Estado](./img/TemaPlaceNuevo/logoPLACE.PNG "Plataforma de Contratación Electrónica")
+![Logo Plataforma Contratación del Estado](img/TemaPlaceNuevo/logoPLACE.PNG "Plataforma de Contratación Electrónica")
 
 [TOC]
 
