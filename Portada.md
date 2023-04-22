@@ -2,9 +2,14 @@
 
 ![Logo Plataforma Contratación del Estado](img/logoPLACE.PNG "Plataforma de Contratación Electrónica")
 
-[TOC]
-
 ## Mapa Web
+
+<sub>  
+
+1. Representación visual, sólo orientativa.  
+1. El mapa web no dispone de enlaces web, de momento...  
+
+</sub>
 
 ```mermaid
 ---
@@ -69,8 +74,6 @@ WEB))
     Información
     Buscador
 ```
-
-<sub>El mapa web no dispone de enlaces web, de momento...</sub>
 
 ----
 
