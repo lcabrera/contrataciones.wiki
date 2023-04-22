@@ -4,12 +4,8 @@
 
 ## Mapa Web
 
-<sub>  
-
-1. Representación visual, sólo orientativa.  
-1. El mapa web no dispone de enlaces web, de momento...  
-
-</sub>
+1. Representación visual, sólo orientativa (Abril 2023).  
+2. El mapa web no dispone de enlaces web, de momento...  
 
 ```mermaid
 ---
@@ -77,12 +73,6 @@ WEB))
 
 ----
 
-| [![Licitaciones][IconoLicitaciones]](https://contrataciondelestado.es/wps/portal/licRecientes "Licitaciones") | [![Buscar publicaciones][IconoPublicaciones]](https://contrataciondelestado.es/wps/portal/licitaciones "Buscar publicaciones") | [![Perfil contratante][PerfilContratante]](https://contrataciondelestado.es/wps/portal/perfilContratante "Perfil contratante") | [![Empresas][IconoEmpresas]](https://contrataciondelestado.es/wps/portal/empresas "Empresas") | [![Organismos públicos][IconoOrganismosPúblicos]](https://contrataciondelestado.es/wps/portal/organismosPublicos "Organismos públicos") |
-|:--------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------:|
-| Últimas licitaciones publicadas                                                                               |                                                      Buscar publicaciones                                                      |                                            Perfiles de contratante en la plataform                                             |                                     Acceso para empresas                                      |                                               Acceso para usuarios de Organismos Públicos                                               |
-
-----
-
 ```mermaid
 ---
 title: "Flowchart: Plataforma de Contratación del Sector Público"
@@ -115,6 +105,16 @@ flowchart TB
     end
 
 ```
+
+<sub>* Por terminar.</sub>
+
+----
+
+| [![Licitaciones][IconoLicitaciones]](https://contrataciondelestado.es/wps/portal/licRecientes "Licitaciones") | [![Buscar publicaciones][IconoPublicaciones]](https://contrataciondelestado.es/wps/portal/licitaciones "Buscar publicaciones") | [![Perfil contratante][PerfilContratante]](https://contrataciondelestado.es/wps/portal/perfilContratante "Perfil contratante") | [![Empresas][IconoEmpresas]](https://contrataciondelestado.es/wps/portal/empresas "Empresas") | [![Organismos públicos][IconoOrganismosPúblicos]](https://contrataciondelestado.es/wps/portal/organismosPublicos "Organismos públicos") |
+|:--------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------:|
+| Últimas licitaciones publicadas                                                                               |                                                      Buscar publicaciones                                                      |                                            Perfiles de contratante en la plataform                                             |                                     Acceso para empresas                                      |                                               Acceso para usuarios de Organismos Públicos                                               |
+
+
 
 ----
 
