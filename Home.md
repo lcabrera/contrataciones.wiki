@@ -1,1 +1,1 @@
-[Portada](../Portada.md) (pruebas iniciales)
+[Portada](Portada.md) (pruebas iniciales)
