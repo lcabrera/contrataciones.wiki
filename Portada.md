@@ -97,7 +97,7 @@ flowchart TB
     subgraph "Licitaciones"
         direction TB
         Licitaciones --> ContratosMenores["Contratos menores"]
-        %% click ContratosMenores href "a" "a" _blank
+        click ContratosMenores href "a" "a" _blank
         Licitaciones --> EncargosAMediosPropios["Encargos a\nmedios propios"]
         %% click EncargosAMediosPropios href "a" "a" _blank
         Licitaciones --> ConsultasDeMercado["Consultas\nde mercado"]
