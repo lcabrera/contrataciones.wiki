@@ -1,5 +1,61 @@
 # Portal de Administración Electrónica
 
+```mermaid
+---
+title: "DIR3: Catálogos"
+---
+mindmap
+MAPA((Catálogos
+DIR3))
+  a["Catalogo de Servicios de Oficina (xlsx)"]
+  b["Catálogo de Comunidades Autónomas (xlsx)"]
+  c["Catálogo de Localidades (xlsx)"]
+  d["Catálogo de Países Catálogo de Países (xlsx)"]
+  e["Catálogo de Provincias"]
+  f["Catálogo de Tipos de Entidad Pública (xlsx)"]
+  g["Catálogo de Tipos de Unidad Orgánica (xlsx)"]
+  h["Catálogo de Tipos de Vía (xlsx)"]
+```
+
+----
+
+```mermaid
+---
+title: "DIR3: Consulta de unidades y oficinas en DIR3"
+---
+mindmap
+MAPA((Unidades y
+oficinas
+en DIR3))
+
+  N10["Listado de Unidades Orgánicas de la AGE (xlsx)"]
+    N11["Listado de Oficinas de la AGE (xlsx)"]
+    N12["Listado de UGEP de la AGE (xlsx)"]
+
+  N20["Listado de Unidades Orgánicas de CCAA (xlsx)"]
+    N21["Listado de Oficinas de las CCAA (xlsx)"]
+    N22["Listado de UGEP de CCAA (xlsx)"]
+
+  N30["Listado de Unidades Orgánicas de EELL (xlsx)"]
+    N31["Listado de Oficinas de las Entidades Locales (xlsx)"]
+    N32["Listado de UGEP de EELL (xlsx)"]
+
+  N40["Listado de Unidades Orgánicas de las Universidades (xlsx)"]
+    N41["Listado de Oficinas de Universidades (xlsx)"]
+    N42["Listado de UGEP de las Universidades (xlsx)"]
+
+  N50["Listado de Unidades Orgánicas de Otras Instituciones (xlsx)"]
+    N51["Listado de Oficinas de Otras Instituciones (xlsx)"]
+    N52["Listado de UGEP de Otras Instituciones (xlsx)"]
+
+  N60["Listado de Unidades Organicas de Justicia (xlsx)"]
+    N61["Listado de Oficinas de la Administración de la Justicia (xlsx)"]
+
+  N70["Listado de Oficinas y Unidades Integradas en la Plataforma SIR (xlsx)"]
+  N80["Listado de Cámaras de Comercio (xlsx)"]
+  N90["Listado Grupos de Acción Local (xlsx)"]
+```
+
 ## Directorio Común de Unidades Orgánicas y Oficinas (DIR3)
 
 [![Directorio Común](https://administracionelectronica.gob.es/ctt/resources/Soluciones/238/logoDir.png "Directorio Común")](https://administracionelectronica.gob.es/ctt/dir3/descargas#.ZEV477bgKrw)
@@ -165,7 +221,7 @@
   - [Catálogo de Tipos de Unidad Orgánica](https://administracionelectronica.gob.es/ctt/resources/Soluciones/238/Descargas/Catalogo%20de%20Tipos%20de%20Unidad%20Organica.xlsx?idIniciativa=238&amp;idElemento=424) (xlsx) - Fecha de modificación: 16/01/2019
 - Catálogo de Tipos de Vía  
   Catálogo de Tipos de Vía
-  - [](https://administracionelectronica.gob.es/ctt/resources/Soluciones/238/Descargas/Catalogo%20de%20Tipos%20de%20Via.xlsx?idIniciativa=238&amp;idElemento=429) (xlsx) - Fecha de modificación: 21/12/2017
+  - [Catálogo de Tipos de Vía](https://administracionelectronica.gob.es/ctt/resources/Soluciones/238/Descargas/Catalogo%20de%20Tipos%20de%20Via.xlsx?idIniciativa=238&amp;idElemento=429) (xlsx) - Fecha de modificación: 21/12/2017
 
 ----
 
